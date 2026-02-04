@@ -1,0 +1,21 @@
+{
+  "name": "markdown-pro-styler",
+  "displayName": "Markdown Pro Styler",
+  "description": "Customize your Markdown preview",
+  "version": "1.4.0",
+  "publisher": "xgtalife",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "contributes": {
+    "markdown.previewScripts": [
+      "./script.js"
+    ],
+    "markdown.previewStyles": [
+      "./styles.css"
+    ]
+  }
+}
